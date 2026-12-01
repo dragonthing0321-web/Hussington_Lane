@@ -2789,6 +2789,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
   scoreText: {fileID: 959692048}
   highScoreText: {fileID: 707654795}
+  totalPointsText: {fileID: 0}
   score: 0
   livesController: {fileID: 1775877593}
   isGameOver: 0
@@ -3753,6 +3754,54 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1639245864
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1639245866}
+  - component: {fileID: 1639245867}
+  m_Layer: 0
+  m_Name: 'PowerUpSpawner '
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1639245866
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1639245864}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.73, y: -0.36, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1639245867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1639245864}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 241a71f85d9b8fa4db8fc1d2fec40575, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PowerupSpawner2
+  powerUpPrefab:
+  - {fileID: 1089417109122629407, guid: 9877f4e70b5a90f4eb314bc23b3a3882, type: 3}
+  heightOffset: 4
+  xOffset: 4
 --- !u!1 &1641428885
 GameObject:
   m_ObjectHideFlags: 0
@@ -4411,7 +4460,7 @@ GameObject:
   - component: {fileID: 1775877594}
   - component: {fileID: 1775877595}
   m_Layer: 0
-  m_Name: Player
+  m_Name: PlayerCharacter
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7168,6 +7217,7 @@ SceneRoots:
   - {fileID: 468247200}
   - {fileID: 1343941928}
   - {fileID: 561037495}
+  - {fileID: 1639245866}
   - {fileID: 526522311}
   - {fileID: 967603457}
   - {fileID: 421885353}

@@ -36,6 +36,8 @@ public class LivesController : MonoBehaviour
                 playerSounds.PlayOneShot(deathSound);
                 scoreManager.isGameOver = true;
                 isGameOver = true;
+                THEPlayer.Instance.ChangePoints((int)scoreManager.score/5);
+                THEPlayer.Instance.SavePlayer();
                 Destroy(gameObject);
                 gameOverScreen.SetActive(true);
                 if (AudioController.Instance != null)
@@ -58,6 +60,8 @@ public class LivesController : MonoBehaviour
                 // SceneManager.LoadScene("MenuScreen");
                 playerSounds.PlayOneShot(deathSound);
                 Destroy(gameObject);
+                THEPlayer.Instance.ChangePoints((int)scoreManager.score / 5);
+                THEPlayer.Instance.SavePlayer();
                 gameOverScreen.SetActive(true);
                 if (AudioController.Instance != null)
                 {

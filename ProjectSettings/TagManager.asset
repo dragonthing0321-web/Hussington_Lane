@@ -7,6 +7,7 @@ TagManager:
   - Enemy
   - Instakill
   - PowerUp
+  - JumpPowerUp
   layers:
   - Default
   - TransparentFX

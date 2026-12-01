@@ -92,6 +92,10 @@ public class PlayerController : MonoBehaviour
         {
 
             scoreManager.AddScore(5);
+            Destroy(collision.gameObject);
+        }
+        if (collision.CompareTag("JumpPowerUp"))
+        {
             StartCoroutine(TripleJumpTime());
             Destroy(collision.gameObject);
         }
