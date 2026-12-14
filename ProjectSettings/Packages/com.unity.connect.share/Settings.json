@@ -19,7 +19,7 @@
             {
                 "type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
                 "key": "buildOutputDirList",
-                "value": "{\"m_Value\":\"C:/Users/DRAKEBOSWELL/Hussington_Lane/WebGL Builds;;;;;;;;;\"}"
+                "value": "{\"m_Value\":\"C:/Users/DRAKEBOSWELL/Hussington_Lane/Temp/UnityTempFile-a65d9fb72592e6f4c9a1277ce3895169/PlayerWithTests/PlayerWithTests;C:/Users/DRAKEBOSWELL/Hussington_Lane/Temp/UnityTempFile-75e5d0876b671b84eaf5c6b3b0d6ff9c/PlayerWithTests/PlayerWithTests;C:/Users/DRAKEBOSWELL/Hussington_Lane/WebGL Builds;;;;;;;\"}"
             }
         ]
     }

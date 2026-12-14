@@ -101,6 +101,13 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    // Draw a gizmo in the editor to visualize the ground check position
+    public void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.blue;
+        Gizmos.DrawLine(groundCheck.position, groundCheck.position + Vector3.down * 0.2f);
+    }
+
     public IEnumerator TripleJumpTime()
     {
         maxJumpValue = 2;
